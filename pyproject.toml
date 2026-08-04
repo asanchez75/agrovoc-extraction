@@ -1,0 +1,9 @@
+[project]
+name = "agrovoc-extractor"
+version = "0.1.0"
+description = "Rate-limited bulk extraction of AGROVOC RDF triples from the FAO public SPARQL endpoint"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.32",
+    "tqdm>=4.66",
+]
